@@ -1,7 +1,7 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
-import StockAnalysis from "./components/stockanalysis";
+import StockAnalysis from "./components/StockAnalysis";
 import Login from "./components/login";
 import SignUp from "./components/signup";
 import ResetPassword from "./components/ResetPassword";
